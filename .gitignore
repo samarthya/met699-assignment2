@@ -1,0 +1,5 @@
+output/
+data/
+.venv/
+__pycache__/
+Assignment2.pdf
